@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <style>
+    *{
+        padding: 0;
+        margin: 0;
+        font-family: 'Courier New', Courier, monospace;
+    }
+      .prince{
+        display: flex;
+        margin: 20px 20px 0;
+        gap: 20px;
+    }
+    .card{
+        height: 500px;
+        width:350px;
+        border: 2px solid blue;
+        border-radius: 15px;
+        overflow: hidden;
+            transition: all .3s ease-in-out;
+
+    }
+    .card:hover{
+transform: translateY(-6px);
+box-shadow: 0 0 20px #ff277f;
+    }
+    .card-image{
+        
+        object-fit: contain;
+        overflow: hidden;
+
+    }
+
+    .card-image img{
+        margin: 5px;
+        height: 400px;
+        width: 297px;
+        
+        border: 2px solid blue;
+        border-radius: 15px;
+        transition: all .3s ease-in-out;
+    }
+.card-image img:hover{
+    transform: scale(1.1);
+}
+.card h2 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 7px 0 5px 5px;
+    
+}
+.card p{
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin: 5px 0 5px 5px;
+}
+
+    .heading{
+        font-size: 40px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        text-align: center;
+        margin-top: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        transition: all .3s ease-in-out;
+
+    }
+    .heading:hover{
+        text-shadow: 0 0 15px #ff277f;
+        transform: translateY(-6px);
+    }
+  </style>
+</head>
+<body>
+<h1 class="heading">Cards</h1>
+    <div class="prince">
+        
+    <div class="card">
+        <div class="card-image">
+<img src="images (2).jpg" alt="">
+        </div>
+        
+            <h2>Gojo</h2>
+            <p>World best sourcer</p>
+        
+
+    </div>
+    <div class="card">
+        <div class="card-image">
+<img src="images1.jpg" alt="">
+        </div>
+        
+            <h2>Gojo</h2>
+            <p>Gretest fighter in world</p>
+        
+
+    </div>
+    <div class="card">
+        <div class="card-image">
+<img src="images 3.jpg" alt="">
+        </div>
+        
+            <h2>Gojo</h2>
+            <p>Six eye user</p>
+        
+
+    </div>
+    </div>
+</body>
+</html>

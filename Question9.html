@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr ;
+            gap: 20px;
+            margin: 20px;
+
+        }
+        .column{
+            background-color: aqua;
+            
+            border: 2px solid gray;
+            text-align: center;
+            text-transform: capitalize;
+             align-content: center;
+             font-size: 40px;
+             box-shadow: 0 0 15px gray;
+        }
+             h1{
+            text-align: center;
+            text-transform: capitalize;
+            background-color: bisque;
+             }
+        
+    </style>
+</head>
+<body>
+    <h1>Grid</h1>
+    <div id="container">
+        <div class="column">
+            column-1
+        </div>
+        <div class="column">
+            column-2
+        </div>
+        <div class="column">
+            column-3
+        </div>
+    </div>
+</body>
+</html>

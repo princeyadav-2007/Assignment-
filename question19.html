@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Show Hide Toggle</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+      background: #f2f2f2;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #myDiv {
+      margin: 20px auto;
+      padding: 30px;
+      max-width: 400px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Show / Hide Toggle</h1>
+
+  <button id="toggleBtn">Hide</button>
+
+  <div id="myDiv">
+    <h2>Hello!</h2>
+    <p>This div can be shown and hidden using JavaScript.</p>
+  </div>
+
+
+  <script>
+
+    const button = document.getElementById("toggleBtn");
+    const div = document.getElementById("myDiv");
+
+    button.addEventListener("click", function () {
+
+      if (div.style.display === "none") {
+
+        div.style.display = "block";
+        button.textContent = "Hide";
+
+      } else {
+
+        div.style.display = "none";
+        button.textContent = "Show";
+
+      }
+
+    });
+
+  </script>
+
+</body>
+
+</html>

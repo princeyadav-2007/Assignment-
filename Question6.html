@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+
+}
+#container{
+    height: 450px;
+    width: 500px;
+    background-color: white;
+    box-shadow: 0 0 15px gray;
+    margin-top: 20px;
+    transition: all .3s ease;
+    border: 2px solid #ff277f;
+}
+#container:hover{
+transform: translateY(-6px);
+    box-shadow: 0 0 25px #ff277f;
+
+}
+
+h1{
+    background-color: aquamarine;
+    text-align: center;
+    text-transform: capitalize;
+}
+form{
+    margin: 10px;
+    word-spacing: 2px;
+    padding: 10px;
+}
+h2{
+    margin: 10px;
+}
+.button{
+    text-align: center;
+    margin-top: 20px;
+}
+.btn{
+    height: 30px;
+    width: 100px;
+    background-color: rgba(255, 128, 244, 0.692);
+    font-size: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 3px  15px gray;
+    transition: all .3s ease-in-out;
+}
+.btn:hover{
+    background-color: white;
+    filter: blur(1.5);
+    transform: translateY(-6px);
+    box-shadow: 0 0 15px rgba(176, 15, 197, 0.692);
+}
+</style>
+<body>
+    
+        <div id="container">
+            <h1>Registraction form</h1>
+            <form>
+                <div class="main">
+                <label>Name :</label>
+                <input type="text" placeholder="Name" required>
+                </div>
+                <br>
+                <br>
+                <div>
+                <label>Email :</label>
+                <input type="email" placeholder="Email" required>
+                </div>
+                <br>
+                <br>
+                <div>
+                <label>Password :</label>
+                <input type="password" placeholder="Password" required>
+                </div>
+                <h2>Qualification</h2>
+                <label for="">10Th Pass</label>
+                <input type="radio" >
+                 <label for="">12Th Pass</label>
+                <input type="radio" >
+                 <label for="">Gradute</label>
+                <input type="radio" >
+               <br>
+                <br>
+                <label for="">Citizenship(Indian)</label>
+                <input type="checkbox">
+                <h2>Select Gender</h1>
+                <select>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="other">Other</option>
+                    </select>
+                    <div class="button">
+                                 <button class="btn" type="button" value="submit">Submit</button>
+
+                    </div>
+            </form>
+
+        </div>
+    
+</body>
+</html>
